@@ -1,7 +1,7 @@
 #  Doodle Draw
 
 <div align="center">
-<img src="app/src/main/res/drawable/logo.png" alt="Doodle Draw" width="200">
+<img src="app/src/main/res/drawable/logo.png" alt="Doodle Draw" width="300">
 </div>
 
 A simple and creative Android drawing application built with **Kotlin** and **Android Studio**.
