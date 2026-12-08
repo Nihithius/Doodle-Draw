@@ -1,5 +1,9 @@
 #  Doodle Draw
 
+<div align="center">
+<img src="app/src/main/res/drawable/logo.png" alt="Doodle Draw" width="200">
+</div>
+
 A simple and creative Android drawing application built with **Kotlin** and **Android Studio**.
 
 Doodle Draw provides a lightweight canvas where users can freely draw, experiment with colors, and create their own digital sketches.
